@@ -113,11 +113,11 @@ Also merged in Hugging Face PEFT and timm, ONNX, Pillow, NVIDIA Earth2Studio and
 <summary><b>Recently merged</b> (updated daily)</summary>
 
 <!-- recent-merged:start -->
+- [shirou/gopsutil#2229](https://github.com/shirou/gopsutil/pull/2229) [disk][darwin]: report the volume's used space on APFS
+- [aeon-toolkit/aeon#4037](https://github.com/aeon-toolkit/aeon/pull/4037) [BUG] Initialise EDR boundary with the number of deleted points
+- [jackc/pgx#2733](https://github.com/jackc/pgx/pull/2733) pgtype: keep display scale when decoding binary numeric zero
 - [cvxpy/cvxpy#3606](https://github.com/cvxpy/cvxpy/pull/3606) Fix sum_largest and cvar canonicalization when the argument has a value
 - [cvxpy/cvxpy#3637](https://github.com/cvxpy/cvxpy/pull/3637) Fix copying gmatmul expressions
-- [cvxpy/cvxpy#3674](https://github.com/cvxpy/cvxpy/pull/3674) Evaluate hstack and concatenate with sparse constants
-- [rasbt/LLMs-from-scratch#1117](https://github.com/rasbt/LLMs-from-scratch/pull/1117) Fix lossy encode/decode round trip in BPETokenizerSimple (tabs and ids 197/198/201)
-- [google/go-github#4733](https://github.com/google/go-github/pull/4733) fix: Escape refs in commit, tag and archive paths
 <!-- recent-merged:end -->
 
 </details>
