@@ -24,7 +24,7 @@
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Aultralytics&type=pullrequests"><img src="https://img.shields.io/badge/Ultralytics-4%20merged-111F68?style=for-the-badge&logo=ultralytics&logoColor=white" alt="Ultralytics: 4 merged pull requests"></a>
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Aroboflow&type=pullrequests"><img src="https://img.shields.io/badge/Roboflow-9%20merged-6706CE?style=for-the-badge&logo=roboflow&logoColor=white" alt="Roboflow: 9 merged pull requests"></a>
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Alballabio&type=pullrequests"><img src="https://img.shields.io/badge/QuantLib-11%20merged-2E7D32?style=for-the-badge" alt="QuantLib: 11 merged pull requests"></a>
-  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Alance-format&type=pullrequests"><img src="https://img.shields.io/badge/Lance-10%20merged-E2583E?style=for-the-badge" alt="Lance: 10 merged pull requests"></a>
+  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Alance-format&type=pullrequests"><img src="https://img.shields.io/badge/Lance-11%20merged-E2583E?style=for-the-badge" alt="Lance: 11 merged pull requests"></a>
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3AFarama-Foundation&type=pullrequests"><img src="https://img.shields.io/badge/Farama%20%C2%B7%20Gymnasium-2%20merged-0081A5?style=for-the-badge" alt="Farama · Gymnasium: 2 merged pull requests"></a>
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Ainfluxdata&type=pullrequests"><img src="https://img.shields.io/badge/InfluxData-3%20merged-22ADF6?style=for-the-badge&logo=influxdb&logoColor=white" alt="InfluxData: 3 merged pull requests"></a>
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Agazebosim+org%3Aros-navigation+org%3Aros2+org%3Aros-planning&type=pullrequests"><img src="https://img.shields.io/badge/ROS%20%26%20Gazebo-2%20merged-22314E?style=for-the-badge&logo=ros&logoColor=white" alt="ROS & Gazebo: 2 merged pull requests"></a>
@@ -103,7 +103,7 @@ Transfer-Encoding: chunked
 | [Feast](https://github.com/feast-dev/feast/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:feast-dev/feast -->11<!-- /n --> | [Point-in-time SQL joins mixed up entity rows](https://github.com/feast-dev/feast/pull/7124) |
 | [Apache Beam](https://github.com/apache/beam/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:apache/beam -->8<!-- /n --> | [RunInference ignored the device for custom inference functions](https://github.com/apache/beam/pull/41086) |
 | [QuantLib](https://github.com/lballabio/QuantLib/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:lballabio/QuantLib -->11<!-- /n --> | [Explicit stub dates were moved to the end of the month](https://github.com/lballabio/QuantLib/pull/3031) |
-| [Lance](https://github.com/lance-format/lance/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:lance-format/lance -->10<!-- /n --> | [GPU-built IVF_PQ dot indexes had much lower recall than CPU builds](https://github.com/lance-format/lance/pull/11199) |
+| [Lance](https://github.com/lance-format/lance/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:lance-format/lance -->11<!-- /n --> | [GPU-built IVF_PQ dot indexes had much lower recall than CPU builds](https://github.com/lance-format/lance/pull/11199) |
 | [NeMo Automodel](https://github.com/NVIDIA-NeMo/Automodel/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:NVIDIA-NeMo/Automodel -->8<!-- /n --> | [Ranks owning one of several nanogpt shards trained on only a slice of it](https://github.com/NVIDIA-NeMo/Automodel/pull/4825) |
 
 Also merged in Hugging Face PEFT and timm, ONNX, Pillow, NVIDIA Earth2Studio and torch-harmonics, Gymnasium, Telegraf, FunASR, NATS, Rerun, NumPyro, Kornia, Trimesh, Gazebo, Nav2, GTSAM, Newton and more.
@@ -113,11 +113,11 @@ Also merged in Hugging Face PEFT and timm, ONNX, Pillow, NVIDIA Earth2Studio and
 <summary><b>Recently merged</b> (updated daily)</summary>
 
 <!-- recent-merged:start -->
+- [lance-format/lance#11138](https://github.com/lance-format/lance/pull/11138) fix(python): use float32 for float64 vectors on MPS
 - [shirou/gopsutil#2229](https://github.com/shirou/gopsutil/pull/2229) [disk][darwin]: report the volume's used space on APFS
 - [aeon-toolkit/aeon#4037](https://github.com/aeon-toolkit/aeon/pull/4037) [BUG] Initialise EDR boundary with the number of deleted points
 - [jackc/pgx#2733](https://github.com/jackc/pgx/pull/2733) pgtype: keep display scale when decoding binary numeric zero
 - [cvxpy/cvxpy#3606](https://github.com/cvxpy/cvxpy/pull/3606) Fix sum_largest and cvar canonicalization when the argument has a value
-- [cvxpy/cvxpy#3637](https://github.com/cvxpy/cvxpy/pull/3637) Fix copying gmatmul expressions
 <!-- recent-merged:end -->
 
 </details>
