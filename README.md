@@ -4,9 +4,9 @@
 
 <!-- big-names:start -->
 <p align="center">
-  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3ANVIDIA+org%3ANVIDIA-NeMo+org%3ANVlabs+org%3Aisaac-sim+org%3ANVIDIA-Omniverse&type=pullrequests"><img src="https://img.shields.io/badge/NVIDIA-18%20merged-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="NVIDIA: 18 merged pull requests"></a>
+  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3ANVIDIA+org%3ANVIDIA-NeMo+org%3ANVlabs+org%3Aisaac-sim+org%3ANVIDIA-Omniverse&type=pullrequests"><img src="https://img.shields.io/badge/NVIDIA-20%20merged-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="NVIDIA: 20 merged pull requests"></a>
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Afeast-dev+org%3Adocling-project&type=pullrequests"><img src="https://img.shields.io/badge/Linux%20Foundation-14%20merged-003778?style=for-the-badge&logo=linuxfoundation&logoColor=white" alt="Linux Foundation: 14 merged pull requests"></a>
-  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Anewton-physics&type=pullrequests"><img src="https://img.shields.io/badge/Newton%20%C2%B7%20Google%20DeepMind%2C%20NVIDIA%2C%20Disney%20Research-5%20merged-5E35B1?style=for-the-badge" alt="Newton · Google DeepMind, NVIDIA, Disney Research: 5 merged pull requests"></a>
+  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Anewton-physics&type=pullrequests"><img src="https://img.shields.io/badge/Newton%20%C2%B7%20Google%20DeepMind%2C%20NVIDIA%2C%20Disney%20Research-6%20merged-5E35B1?style=for-the-badge" alt="Newton · Google DeepMind, NVIDIA, Disney Research: 6 merged pull requests"></a>
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3ARobotLocomotion+org%3AToyotaResearchInstitute+org%3ATRI-ML&type=pullrequests"><img src="https://img.shields.io/badge/Toyota%20Research%20Institute-5%20merged-EB0A1E?style=for-the-badge&logo=toyota&logoColor=white" alt="Toyota Research Institute: 5 merged pull requests"></a>
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Agoogle+org%3Agoogle-deepmind+org%3Agoogle-research+org%3Agoogle-ai-edge+org%3Atensorflow+org%3Akeras-team+org%3Ajax-ml&type=pullrequests"><img src="https://img.shields.io/badge/Google-4%20merged-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google: 4 merged pull requests"></a>
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Aintel+org%3Aopenvinotoolkit+org%3Aopen-edge-platform&type=pullrequests"><img src="https://img.shields.io/badge/Intel-2%20merged-0071C5?style=for-the-badge&logo=intel&logoColor=white" alt="Intel: 2 merged pull requests"></a>
@@ -20,8 +20,8 @@
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Atesseract-ocr&type=pullrequests"><img src="https://img.shields.io/badge/Tesseract%20OCR-3%20merged-1E88E5?style=for-the-badge" alt="Tesseract OCR: 3 merged pull requests"></a>
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Avllm-project&type=pullrequests"><img src="https://img.shields.io/badge/vLLM-1%20merged-30A2FF?style=for-the-badge" alt="vLLM: 1 merged pull requests"></a>
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Aapache&type=pullrequests"><img src="https://img.shields.io/badge/Apache-15%20merged-D22128?style=for-the-badge&logo=apache&logoColor=white" alt="Apache: 15 merged pull requests"></a>
-  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Aopencv&type=pullrequests"><img src="https://img.shields.io/badge/OpenCV-12%20merged-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV: 12 merged pull requests"></a>
-  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Aultralytics&type=pullrequests"><img src="https://img.shields.io/badge/Ultralytics-4%20merged-111F68?style=for-the-badge&logo=ultralytics&logoColor=white" alt="Ultralytics: 4 merged pull requests"></a>
+  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Aopencv&type=pullrequests"><img src="https://img.shields.io/badge/OpenCV-13%20merged-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV: 13 merged pull requests"></a>
+  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Aultralytics&type=pullrequests"><img src="https://img.shields.io/badge/Ultralytics-5%20merged-111F68?style=for-the-badge&logo=ultralytics&logoColor=white" alt="Ultralytics: 5 merged pull requests"></a>
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Aroboflow&type=pullrequests"><img src="https://img.shields.io/badge/Roboflow-9%20merged-6706CE?style=for-the-badge&logo=roboflow&logoColor=white" alt="Roboflow: 9 merged pull requests"></a>
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Alballabio&type=pullrequests"><img src="https://img.shields.io/badge/QuantLib-11%20merged-2E7D32?style=for-the-badge" alt="QuantLib: 11 merged pull requests"></a>
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Alance-format&type=pullrequests"><img src="https://img.shields.io/badge/Lance-11%20merged-E2583E?style=for-the-badge" alt="Lance: 11 merged pull requests"></a>
@@ -30,13 +30,16 @@
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Agazebosim+org%3Aros-navigation+org%3Aros2+org%3Aros-planning&type=pullrequests"><img src="https://img.shields.io/badge/ROS%20%26%20Gazebo-2%20merged-22314E?style=for-the-badge&logo=ros&logoColor=white" alt="ROS & Gazebo: 2 merged pull requests"></a>
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Apython-pillow&type=pullrequests"><img src="https://img.shields.io/badge/Pillow-1%20merged-3D7AB3?style=for-the-badge" alt="Pillow: 1 merged pull requests"></a>
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Anats-io&type=pullrequests"><img src="https://img.shields.io/badge/NATS%20%C2%B7%20CNCF-1%20merged-27AAE1?style=for-the-badge&logo=natsdotio&logoColor=white" alt="NATS · CNCF: 1 merged pull requests"></a>
+  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Acvxpy&type=pullrequests"><img src="https://img.shields.io/badge/CVXPY-4%20merged-8C1515?style=for-the-badge" alt="CVXPY: 4 merged pull requests"></a>
+  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Axorbitsai&type=pullrequests"><img src="https://img.shields.io/badge/Xorbits%20Inference-3%20merged-4E5BF6?style=for-the-badge" alt="Xorbits Inference: 3 merged pull requests"></a>
+  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Apyro-ppl&type=pullrequests"><img src="https://img.shields.io/badge/NumPyro-3%20merged-F05A2C?style=for-the-badge" alt="NumPyro: 3 merged pull requests"></a>
 </p>
 <p align="center"><sub>In review</sub></p>
 <p align="center">
   <a href="https://github.com/search?q=is%3Apr+is%3Aopen+author%3Asohailshk+org%3Amicrosoft&type=pullrequests"><img src="https://img.shields.io/badge/Microsoft-5%20in%20review-6e7681?style=for-the-badge" alt="Microsoft: 5 pull requests in review"></a>
   <a href="https://github.com/search?q=is%3Apr+is%3Aopen+author%3Asohailshk+org%3Afacebookresearch+org%3Afacebook+org%3Ameta-llama&type=pullrequests"><img src="https://img.shields.io/badge/Meta-6%20in%20review-6e7681?style=for-the-badge&logo=meta&logoColor=white" alt="Meta: 6 pull requests in review"></a>
   <a href="https://github.com/search?q=is%3Apr+is%3Aopen+author%3Asohailshk+org%3Aapple+org%3Aml-explore&type=pullrequests"><img src="https://img.shields.io/badge/Apple-3%20in%20review-6e7681?style=for-the-badge&logo=apple&logoColor=white" alt="Apple: 3 pull requests in review"></a>
-  <a href="https://github.com/search?q=is%3Apr+is%3Aopen+author%3Asohailshk+org%3Apytorch&type=pullrequests"><img src="https://img.shields.io/badge/PyTorch-5%20in%20review-6e7681?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch: 5 pull requests in review"></a>
+  <a href="https://github.com/search?q=is%3Apr+is%3Aopen+author%3Asohailshk+org%3Apytorch&type=pullrequests"><img src="https://img.shields.io/badge/PyTorch-6%20in%20review-6e7681?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch: 6 pull requests in review"></a>
   <a href="https://github.com/search?q=is%3Apr+is%3Aopen+author%3Asohailshk+org%3Anumpy&type=pullrequests"><img src="https://img.shields.io/badge/NumPy-2%20in%20review-6e7681?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy: 2 pull requests in review"></a>
   <a href="https://github.com/search?q=is%3Apr+is%3Aopen+author%3Asohailshk+org%3Ascipy&type=pullrequests"><img src="https://img.shields.io/badge/SciPy-2%20in%20review-6e7681?style=for-the-badge&logo=scipy&logoColor=white" alt="SciPy: 2 pull requests in review"></a>
   <a href="https://github.com/search?q=is%3Apr+is%3Aopen+author%3Asohailshk+org%3Adeepspeedai&type=pullrequests"><img src="https://img.shields.io/badge/DeepSpeed-1%20in%20review-6e7681?style=for-the-badge" alt="DeepSpeed: 1 pull requests in review"></a>
@@ -71,7 +74,7 @@ Transfer-Encoding: chunked
       "Data Structures and Algorithms",
       "Exploring new technologies"
     ],
-    "open_source": "170+ merged fixes in 60+ upstream projects"
+    "open_source": "185+ merged fixes in 65+ upstream projects"
   }
 }
 ```
@@ -90,10 +93,10 @@ Transfer-Encoding: chunked
 |:--|--:|:--|
 | [Hugging Face Transformers](https://github.com/huggingface/transformers/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:huggingface/transformers -->1<!-- /n --> | [Falcon let packed sequences attend across each other](https://github.com/huggingface/transformers/pull/50894) |
 | [LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:rasbt/LLMs-from-scratch -->2<!-- /n --> | [BPE tokenizer round trip lost tabs and some token ids](https://github.com/rasbt/LLMs-from-scratch/pull/1117) |
-| [OpenCV](https://github.com/opencv/opencv/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:opencv/opencv -->12<!-- /n --> | [CLAHE read pixels outside a sub-matrix while padding](https://github.com/opencv/opencv/pull/30782) |
+| [OpenCV](https://github.com/opencv/opencv/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:opencv/opencv -->13<!-- /n --> | [CLAHE read pixels outside a sub-matrix while padding](https://github.com/opencv/opencv/pull/30782) |
 | [Tesseract OCR](https://github.com/tesseract-ocr/tesseract/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:tesseract-ocr/tesseract -->3<!-- /n --> | [Recognize crashed when no language was loaded](https://github.com/tesseract-ocr/tesseract/pull/4681) |
 | [Docling](https://github.com/docling-project/docling/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:docling-project/docling -->3<!-- /n --> | [Document images ignored their EXIF orientation](https://github.com/docling-project/docling/pull/5246) |
-| [Ultralytics](https://github.com/ultralytics/ultralytics/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:ultralytics/ultralytics -->4<!-- /n --> | [ONNX models on MPS crashed or drifted from CPU results](https://github.com/ultralytics/ultralytics/pull/27117) |
+| [Ultralytics](https://github.com/ultralytics/ultralytics/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:ultralytics/ultralytics -->5<!-- /n --> | [ONNX models on MPS crashed or drifted from CPU results](https://github.com/ultralytics/ultralytics/pull/27117) |
 | [Supervision](https://github.com/roboflow/supervision/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:roboflow/supervision -->7<!-- /n --> | [YOLO-NAS pose scores were lost as detection confidence](https://github.com/roboflow/supervision/pull/2909) |
 | [Black](https://github.com/psf/black/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:psf/black -->1<!-- /n --> | [Preview style dropped the parentheses of a walrus dict value](https://github.com/psf/black/pull/5727) |
 | [XGBoost](https://github.com/dmlc/xgboost/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:dmlc/xgboost -->1<!-- /n --> | [Query weights broke ndcg when a query had no relevant documents](https://github.com/dmlc/xgboost/pull/12833) |
@@ -105,19 +108,24 @@ Transfer-Encoding: chunked
 | [QuantLib](https://github.com/lballabio/QuantLib/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:lballabio/QuantLib -->11<!-- /n --> | [Explicit stub dates were moved to the end of the month](https://github.com/lballabio/QuantLib/pull/3031) |
 | [Lance](https://github.com/lance-format/lance/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:lance-format/lance -->11<!-- /n --> | [GPU-built IVF_PQ dot indexes had much lower recall than CPU builds](https://github.com/lance-format/lance/pull/11199) |
 | [NeMo Automodel](https://github.com/NVIDIA-NeMo/Automodel/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:NVIDIA-NeMo/Automodel -->8<!-- /n --> | [Ranks owning one of several nanogpt shards trained on only a slice of it](https://github.com/NVIDIA-NeMo/Automodel/pull/4825) |
+| [NVIDIA Earth-2 Studio](https://github.com/NVIDIA/earth2studio/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:NVIDIA/earth2studio -->7<!-- /n --> | [ISD weather-station data returned duplicate rows and missed cross-year windows](https://github.com/NVIDIA/earth2studio/pull/1374) |
+| [Newton Physics](https://github.com/newton-physics/newton/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:newton-physics/newton -->6<!-- /n --> | [Joint frame updates never reached the native MuJoCo model](https://github.com/newton-physics/newton/pull/5373) |
+| [PyIceberg](https://github.com/apache/iceberg-python/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:apache/iceberg-python -->5<!-- /n --> | [snapshot_as_of_timestamp took the last log entry, not the latest snapshot](https://github.com/apache/iceberg-python/pull/4361) |
+| [CVXPY](https://github.com/cvxpy/cvxpy/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:cvxpy/cvxpy -->4<!-- /n --> | [The dotsort gradient was wrong for matrix arguments](https://github.com/cvxpy/cvxpy/pull/3607) |
+| [FunASR](https://github.com/modelscope/FunASR/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:modelscope/FunASR -->4<!-- /n --> | [int16 NumPy waveforms reached the models without scaling to [-1, 1)](https://github.com/modelscope/FunASR/pull/3890) |
 
-Also merged in Hugging Face PEFT and timm, ONNX, Pillow, NVIDIA Earth2Studio and torch-harmonics, Gymnasium, Telegraf, FunASR, NATS, Rerun, NumPyro, Kornia, Trimesh, Gazebo, Nav2, GTSAM, Newton and more.
+Also merged in Hugging Face PEFT and timm, ONNX, Pillow, NVIDIA torch-harmonics, Gymnasium, Telegraf, Xinference, NATS, Rerun, NumPyro, Kornia, Trimesh, skfolio, Gazebo, Nav2, GTSAM and more.
 [See every merged PR →](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+-user%3Asohailshk&type=pullrequests&s=updated)
 
 <details>
 <summary><b>Recently merged</b> (updated daily)</summary>
 
 <!-- recent-merged:start -->
-- [lance-format/lance#11138](https://github.com/lance-format/lance/pull/11138) fix(python): use float32 for float64 vectors on MPS
-- [shirou/gopsutil#2229](https://github.com/shirou/gopsutil/pull/2229) [disk][darwin]: report the volume's used space on APFS
-- [aeon-toolkit/aeon#4037](https://github.com/aeon-toolkit/aeon/pull/4037) [BUG] Initialise EDR boundary with the number of deleted points
-- [jackc/pgx#2733](https://github.com/jackc/pgx/pull/2733) pgtype: keep display scale when decoding binary numeric zero
-- [cvxpy/cvxpy#3606](https://github.com/cvxpy/cvxpy/pull/3606) Fix sum_largest and cvar canonicalization when the argument has a value
+- [NVIDIA/earth2studio#1461](https://github.com/NVIDIA/earth2studio/pull/1461) Select the OISST output backend from the requested device
+- [foxglove/mcap#1958](https://github.com/foxglove/mcap/pull/1958) python: include unchunked schemas and channels in the data section CRC
+- [opencv/opencv#31229](https://github.com/opencv/opencv/pull/31229) dnn: fix int8 depthwise 3x3 convolution with dilation and small heights
+- [ultralytics/ultralytics#27464](https://github.com/ultralytics/ultralytics/pull/27464) Fix ObjectCounter IN/OUT on slanted lines, one-frame-late track removal, and OpenVINO OBB NMS on ARM CPUs
+- [newton-physics/newton#5332](https://github.com/newton-physics/newton/pull/5332) Fix add_shape_plane for -Z plane normals
 <!-- recent-merged:end -->
 
 </details>

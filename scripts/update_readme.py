@@ -66,6 +66,9 @@ BIG_NAMES = [
     ("ROS & Gazebo", ["gazebosim", "ros-navigation", "ros2", "ros-planning"], "ros", "22314E"),
     ("Pillow", ["python-pillow"], "", "3D7AB3"),
     ("NATS · CNCF", ["nats-io"], "natsdotio", "27AAE1"),
+    ("CVXPY", ["cvxpy"], "", "8C1515"),
+    ("Xorbits Inference", ["xorbitsai"], "", "4E5BF6"),
+    ("NumPyro", ["pyro-ppl"], "", "F05A2C"),
 ]
 
 COUNT_RE = re.compile(r"(<!-- n:([\w.-]+/[\w.-]+) -->)\d*(<!-- /n -->)")
