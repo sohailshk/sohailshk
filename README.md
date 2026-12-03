@@ -4,7 +4,7 @@
 
 <!-- big-names:start -->
 <p align="center">
-  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3ANVIDIA+org%3ANVIDIA-NeMo+org%3ANVlabs+org%3Aisaac-sim+org%3ANVIDIA-Omniverse&type=pullrequests"><img src="https://img.shields.io/badge/NVIDIA-20%20merged-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="NVIDIA: 20 merged pull requests"></a>
+  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3ANVIDIA+org%3ANVIDIA-NeMo+org%3ANVlabs+org%3Aisaac-sim+org%3ANVIDIA-Omniverse&type=pullrequests"><img src="https://img.shields.io/badge/NVIDIA-21%20merged-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="NVIDIA: 21 merged pull requests"></a>
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Afeast-dev+org%3Adocling-project&type=pullrequests"><img src="https://img.shields.io/badge/Linux%20Foundation-14%20merged-003778?style=for-the-badge&logo=linuxfoundation&logoColor=white" alt="Linux Foundation: 14 merged pull requests"></a>
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Anewton-physics&type=pullrequests"><img src="https://img.shields.io/badge/Newton%20%C2%B7%20Google%20DeepMind%2C%20NVIDIA%2C%20Disney%20Research-6%20merged-5E35B1?style=for-the-badge" alt="Newton · Google DeepMind, NVIDIA, Disney Research: 6 merged pull requests"></a>
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3ARobotLocomotion+org%3AToyotaResearchInstitute+org%3ATRI-ML&type=pullrequests"><img src="https://img.shields.io/badge/Toyota%20Research%20Institute-5%20merged-EB0A1E?style=for-the-badge&logo=toyota&logoColor=white" alt="Toyota Research Institute: 5 merged pull requests"></a>
@@ -37,7 +37,7 @@
 <p align="center"><sub>In review</sub></p>
 <p align="center">
   <a href="https://github.com/search?q=is%3Apr+is%3Aopen+author%3Asohailshk+org%3Amicrosoft&type=pullrequests"><img src="https://img.shields.io/badge/Microsoft-5%20in%20review-6e7681?style=for-the-badge" alt="Microsoft: 5 pull requests in review"></a>
-  <a href="https://github.com/search?q=is%3Apr+is%3Aopen+author%3Asohailshk+org%3Afacebookresearch+org%3Afacebook+org%3Ameta-llama&type=pullrequests"><img src="https://img.shields.io/badge/Meta-6%20in%20review-6e7681?style=for-the-badge&logo=meta&logoColor=white" alt="Meta: 6 pull requests in review"></a>
+  <a href="https://github.com/search?q=is%3Apr+is%3Aopen+author%3Asohailshk+org%3Afacebookresearch+org%3Afacebook+org%3Ameta-llama&type=pullrequests"><img src="https://img.shields.io/badge/Meta-7%20in%20review-6e7681?style=for-the-badge&logo=meta&logoColor=white" alt="Meta: 7 pull requests in review"></a>
   <a href="https://github.com/search?q=is%3Apr+is%3Aopen+author%3Asohailshk+org%3Aapple+org%3Aml-explore&type=pullrequests"><img src="https://img.shields.io/badge/Apple-3%20in%20review-6e7681?style=for-the-badge&logo=apple&logoColor=white" alt="Apple: 3 pull requests in review"></a>
   <a href="https://github.com/search?q=is%3Apr+is%3Aopen+author%3Asohailshk+org%3Apytorch&type=pullrequests"><img src="https://img.shields.io/badge/PyTorch-6%20in%20review-6e7681?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch: 6 pull requests in review"></a>
   <a href="https://github.com/search?q=is%3Apr+is%3Aopen+author%3Asohailshk+org%3Anumpy&type=pullrequests"><img src="https://img.shields.io/badge/NumPy-2%20in%20review-6e7681?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy: 2 pull requests in review"></a>
@@ -121,11 +121,11 @@ Also merged in Hugging Face PEFT and timm, ONNX, Pillow, NVIDIA torch-harmonics,
 <summary><b>Recently merged</b> (updated daily)</summary>
 
 <!-- recent-merged:start -->
-- [NVIDIA/earth2studio#1461](https://github.com/NVIDIA/earth2studio/pull/1461) Select the OISST output backend from the requested device
-- [foxglove/mcap#1958](https://github.com/foxglove/mcap/pull/1958) python: include unchunked schemas and channels in the data section CRC
-- [opencv/opencv#31229](https://github.com/opencv/opencv/pull/31229) dnn: fix int8 depthwise 3x3 convolution with dilation and small heights
-- [ultralytics/ultralytics#27464](https://github.com/ultralytics/ultralytics/pull/27464) Fix ObjectCounter IN/OUT on slanted lines, one-frame-late track removal, and OpenVINO OBB NMS on ARM CPUs
-- [newton-physics/newton#5332](https://github.com/newton-physics/newton/pull/5332) Fix add_shape_plane for -Z plane normals
+- [NVIDIA-NeMo/Speech#16635](https://github.com/NVIDIA-NeMo/Speech/pull/16635) fix(tts): return the original volume from EnergyAudioTrimmer
+- [Nixtla/neuralforecast#1760](https://github.com/Nixtla/neuralforecast/pull/1760) fix(tsdataset): read LocalFiles series chunks in time order
+- [mikedh/trimesh#2698](https://github.com/mikedh/trimesh/pull/2698) Default omitted SVG shape coordinates to zero
+- [foxglove/mcap#1963](https://github.com/foxglove/mcap/pull/1963) python: write schemas and channels when the last chunk has no messages
+- [foxglove/mcap#1962](https://github.com/foxglove/mcap/pull/1962) swift: write schemas and channels when the last chunk has no messages
 <!-- recent-merged:end -->
 
 </details>
