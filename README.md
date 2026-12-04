@@ -3,7 +3,7 @@
 <h3 align="center">🏢 Open-source contributions at</h3>
 
 <!-- big-names:start -->
-<p align="center"><b>195+ merged pull requests in 70+ open-source projects</b></p>
+<p align="center"><b>200+ merged pull requests in 70+ open-source projects</b></p>
 <p align="center">
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3ANVIDIA+org%3ANVIDIA-NeMo+org%3ANVlabs+org%3Aisaac-sim+org%3ANVIDIA-Omniverse&type=pullrequests"><img src="https://img.shields.io/badge/NVIDIA-22%20merged-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="NVIDIA: 22 merged pull requests"></a>
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Agoogle+org%3Agoogle-deepmind+org%3Agoogle-research+org%3Agoogle-ai-edge+org%3Atensorflow+org%3Akeras-team+org%3Ajax-ml&type=pullrequests"><img src="https://img.shields.io/badge/Google-4%20merged-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google: 4 merged pull requests"></a>
@@ -16,8 +16,8 @@
 <p align="center">
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Afeast-dev+org%3Adocling-project&type=pullrequests"><img src="https://img.shields.io/badge/Linux%20Foundation-15%20merged-003778?style=for-the-badge&logo=linuxfoundation&logoColor=white" alt="Linux Foundation: 15 merged pull requests"></a>
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Aapache&type=pullrequests"><img src="https://img.shields.io/badge/Apache%20Software%20Foundation-15%20merged-D22128?style=for-the-badge&logo=apache&logoColor=white" alt="Apache Software Foundation: 15 merged pull requests"></a>
-  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Anewton-physics&type=pullrequests"><img src="https://img.shields.io/badge/Newton%20%C2%B7%20Google%20DeepMind%2C%20NVIDIA%2C%20Disney%20Research-6%20merged-5E35B1?style=for-the-badge" alt="Newton · Google DeepMind, NVIDIA, Disney Research: 6 merged pull requests"></a>
-  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Apsf&type=pullrequests"><img src="https://img.shields.io/badge/Python%20Software%20Foundation-1%20merged-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python Software Foundation: 1 merged pull request"></a>
+  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Anewton-physics&type=pullrequests"><img src="https://img.shields.io/badge/Newton%20%C2%B7%20Google%20DeepMind%2C%20NVIDIA%2C%20Disney%20Research-7%20merged-5E35B1?style=for-the-badge" alt="Newton · Google DeepMind, NVIDIA, Disney Research: 7 merged pull requests"></a>
+  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Apsf&type=pullrequests"><img src="https://img.shields.io/badge/Python%20Software%20Foundation-3%20merged-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python Software Foundation: 3 merged pull requests"></a>
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Anats-io&type=pullrequests"><img src="https://img.shields.io/badge/NATS%20%C2%B7%20CNCF-1%20merged-27AAE1?style=for-the-badge&logo=natsdotio&logoColor=white" alt="NATS · CNCF: 1 merged pull request"></a>
 </p>
 <p align="center">
@@ -71,7 +71,7 @@ Transfer-Encoding: chunked
       "Data Structures and Algorithms",
       "Exploring new technologies"
     ],
-    "open_source": "195+ merged fixes in 70+ upstream projects"
+    "open_source": "200+ merged fixes in 70+ upstream projects"
   }
 }
 ```
@@ -99,7 +99,7 @@ Transfer-Encoding: chunked
 | [Supervision · Roboflow](https://github.com/roboflow/supervision/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:roboflow/supervision -->7<!-- /n --> | [YOLO-NAS pose scores were lost as detection confidence](https://github.com/roboflow/supervision/pull/2909) |
 | [Feast · Linux Foundation](https://github.com/feast-dev/feast/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:feast-dev/feast -->12<!-- /n --> | [Point-in-time SQL joins mixed up entity rows](https://github.com/feast-dev/feast/pull/7124) |
 | [Apache Beam](https://github.com/apache/beam/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:apache/beam -->8<!-- /n --> | [RunInference ignored the device for custom inference functions](https://github.com/apache/beam/pull/41086) |
-| [Newton Physics](https://github.com/newton-physics/newton/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:newton-physics/newton -->6<!-- /n --> | [Joint frame updates never reached the native MuJoCo model](https://github.com/newton-physics/newton/pull/5373) |
+| [Newton Physics](https://github.com/newton-physics/newton/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:newton-physics/newton -->7<!-- /n --> | [Joint frame updates never reached the native MuJoCo model](https://github.com/newton-physics/newton/pull/5373) |
 
 <details>
 <summary><b>More projects</b></summary>
@@ -111,7 +111,7 @@ Transfer-Encoding: chunked
 | [PyIceberg · Apache](https://github.com/apache/iceberg-python/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:apache/iceberg-python -->5<!-- /n --> | [snapshot_as_of_timestamp took the last log entry, not the latest snapshot](https://github.com/apache/iceberg-python/pull/4361) |
 | [Docling · Linux Foundation](https://github.com/docling-project/docling/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:docling-project/docling -->3<!-- /n --> | [Document images ignored their EXIF orientation](https://github.com/docling-project/docling/pull/5246) |
 | [Tesseract OCR](https://github.com/tesseract-ocr/tesseract/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:tesseract-ocr/tesseract -->3<!-- /n --> | [Recognize crashed when no language was loaded](https://github.com/tesseract-ocr/tesseract/pull/4681) |
-| [Black · Python Software Foundation](https://github.com/psf/black/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:psf/black -->1<!-- /n --> | [Preview style dropped the parentheses of a walrus dict value](https://github.com/psf/black/pull/5727) |
+| [Black · Python Software Foundation](https://github.com/psf/black/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:psf/black -->3<!-- /n --> | [Preview style dropped the parentheses of a walrus dict value](https://github.com/psf/black/pull/5727) |
 | [XGBoost](https://github.com/dmlc/xgboost/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:dmlc/xgboost -->1<!-- /n --> | [Query weights broke ndcg when a query had no relevant documents](https://github.com/dmlc/xgboost/pull/12833) |
 | [LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:rasbt/LLMs-from-scratch -->2<!-- /n --> | [BPE tokenizer round trip lost tabs and some token ids](https://github.com/rasbt/LLMs-from-scratch/pull/1117) |
 | [MCAP · Foxglove](https://github.com/foxglove/mcap/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:foxglove/mcap -->4<!-- /n --> | [Schemas and channels were not written when the last chunk had no messages](https://github.com/foxglove/mcap/pull/1963) |
@@ -128,11 +128,11 @@ Also merged in Hugging Face PEFT and timm, NVIDIA Model Optimizer, NeMo Speech a
 <summary><b>Recently merged</b> (updated daily)</summary>
 
 <!-- recent-merged:start -->
+- [psf/black#5725](https://github.com/psf/black/pull/5725) Fix crash on a doubly parenthesized walrus as a with item
+- [psf/black#5726](https://github.com/psf/black/pull/5726) Fix wrap_comprehension_in crash on a parenthesized walrus or bare yield iterable (preview)
+- [newton-physics/newton#5362](https://github.com/newton-physics/newton/pull/5362) Fix particle builder helpers for non-Warp vectors
+- [pixeltable/pixeltable#2092](https://github.com/pixeltable/pixeltable/pull/2092) Keep the element dtype of tensor columns in import_parquet()
 - [opencv/opencv#30896](https://github.com/opencv/opencv/pull/30896) dnn: fix depthwise 3x3 convolution with dilation and on small inputs
-- [NVIDIA/Model-Optimizer#3687](https://github.com/NVIDIA/Model-Optimizer/pull/3687) Report the unsupported sparsity pattern instead of raising AttributeError
-- [feast-dev/feast#7270](https://github.com/feast-dev/feast/pull/7270) fix: Return one row per entity row when source rows tie on their timestamps
-- [astronomer/astronomer-cosmos#3179](https://github.com/astronomer/astronomer-cosmos/pull/3179) Include dbt ls output keys in the dbt ls cache key
-- [NVIDIA-NeMo/Speech#16635](https://github.com/NVIDIA-NeMo/Speech/pull/16635) fix(tts): return the original volume from EnergyAudioTrimmer
 <!-- recent-merged:end -->
 
 </details>
