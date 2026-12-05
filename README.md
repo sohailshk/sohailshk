@@ -3,9 +3,9 @@
 <h3 align="center">🏢 Open-source contributions at</h3>
 
 <!-- big-names:start -->
-<p align="center"><b>200+ merged pull requests in 70+ open-source projects</b></p>
+<p align="center"><b>205+ merged pull requests in 70+ open-source projects</b></p>
 <p align="center">
-  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3ANVIDIA+org%3ANVIDIA-NeMo+org%3ANVlabs+org%3Aisaac-sim+org%3ANVIDIA-Omniverse&type=pullrequests"><img src="https://img.shields.io/badge/NVIDIA-22%20merged-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="NVIDIA: 22 merged pull requests"></a>
+  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3ANVIDIA+org%3ANVIDIA-NeMo+org%3ANVlabs+org%3Aisaac-sim+org%3ANVIDIA-Omniverse&type=pullrequests"><img src="https://img.shields.io/badge/NVIDIA-23%20merged-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="NVIDIA: 23 merged pull requests"></a>
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Agoogle+org%3Agoogle-deepmind+org%3Agoogle-research+org%3Agoogle-ai-edge+org%3Atensorflow+org%3Akeras-team+org%3Ajax-ml&type=pullrequests"><img src="https://img.shields.io/badge/Google-4%20merged-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google: 4 merged pull requests"></a>
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Ahuggingface&type=pullrequests"><img src="https://img.shields.io/badge/Hugging%20Face-5%20merged-FFD21E?style=for-the-badge&logo=huggingface&logoColor=white" alt="Hugging Face: 5 merged pull requests"></a>
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3ARobotLocomotion+org%3AToyotaResearchInstitute+org%3ATRI-ML&type=pullrequests"><img src="https://img.shields.io/badge/Toyota%20Research%20Institute-5%20merged-EB0A1E?style=for-the-badge&logo=toyota&logoColor=white" alt="Toyota Research Institute: 5 merged pull requests"></a>
@@ -23,7 +23,7 @@
 <p align="center">
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Aopencv&type=pullrequests"><img src="https://img.shields.io/badge/OpenCV-14%20merged-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV: 14 merged pull requests"></a>
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Aultralytics&type=pullrequests"><img src="https://img.shields.io/badge/Ultralytics-5%20merged-111F68?style=flat-square&logo=ultralytics&logoColor=white" alt="Ultralytics: 5 merged pull requests"></a>
-  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Aroboflow&type=pullrequests"><img src="https://img.shields.io/badge/Roboflow-9%20merged-6706CE?style=flat-square&logo=roboflow&logoColor=white" alt="Roboflow: 9 merged pull requests"></a>
+  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Aroboflow&type=pullrequests"><img src="https://img.shields.io/badge/Roboflow-10%20merged-6706CE?style=flat-square&logo=roboflow&logoColor=white" alt="Roboflow: 10 merged pull requests"></a>
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3ALightning-AI&type=pullrequests"><img src="https://img.shields.io/badge/Lightning%20AI-1%20merged-792EE5?style=flat-square&logo=lightning&logoColor=white" alt="Lightning AI: 1 merged pull request"></a>
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Avllm-project&type=pullrequests"><img src="https://img.shields.io/badge/vLLM-1%20merged-30A2FF?style=flat-square" alt="vLLM: 1 merged pull request"></a>
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Aonnx&type=pullrequests"><img src="https://img.shields.io/badge/ONNX-1%20merged-005CED?style=flat-square&logo=onnx&logoColor=white" alt="ONNX: 1 merged pull request"></a>
@@ -71,7 +71,7 @@ Transfer-Encoding: chunked
       "Data Structures and Algorithms",
       "Exploring new technologies"
     ],
-    "open_source": "200+ merged fixes in 70+ upstream projects"
+    "open_source": "205+ merged fixes in 70+ upstream projects"
   }
 }
 ```
@@ -90,7 +90,7 @@ Transfer-Encoding: chunked
 |:--|--:|:--|
 | [Transformers · Hugging Face](https://github.com/huggingface/transformers/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:huggingface/transformers -->1<!-- /n --> | [Falcon let packed sequences attend across each other](https://github.com/huggingface/transformers/pull/50894) |
 | [TensorRT-LLM · NVIDIA](https://github.com/NVIDIA/TensorRT-LLM/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:NVIDIA/TensorRT-LLM -->3<!-- /n --> | [load_image failed on file:// URIs and special characters](https://github.com/NVIDIA/TensorRT-LLM/pull/22193) |
-| [NeMo Automodel · NVIDIA](https://github.com/NVIDIA-NeMo/Automodel/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:NVIDIA-NeMo/Automodel -->8<!-- /n --> | [Ranks owning one of several nanogpt shards trained on only a slice of it](https://github.com/NVIDIA-NeMo/Automodel/pull/4825) |
+| [NeMo Automodel · NVIDIA](https://github.com/NVIDIA-NeMo/Automodel/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:NVIDIA-NeMo/Automodel -->9<!-- /n --> | [Ranks owning one of several nanogpt shards trained on only a slice of it](https://github.com/NVIDIA-NeMo/Automodel/pull/4825) |
 | [Earth-2 Studio · NVIDIA](https://github.com/NVIDIA/earth2studio/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:NVIDIA/earth2studio -->7<!-- /n --> | [ISD weather-station data returned duplicate rows and missed cross-year windows](https://github.com/NVIDIA/earth2studio/pull/1374) |
 | [MuJoCo · Google DeepMind](https://github.com/google-deepmind/mujoco/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:google-deepmind/mujoco -->3<!-- /n --> | [MJX RK4 steps returned sensor data from the wrong stage](https://github.com/google-deepmind/mujoco/pull/3903) |
 | [Drake · Toyota Research Institute](https://github.com/RobotLocomotion/drake/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:RobotLocomotion/drake -->5<!-- /n --> | [yaml_load shared aliased nodes instead of copying them](https://github.com/RobotLocomotion/drake/pull/25230) |
@@ -128,11 +128,11 @@ Also merged in Hugging Face PEFT and timm, NVIDIA Model Optimizer, NeMo Speech a
 <summary><b>Recently merged</b> (updated daily)</summary>
 
 <!-- recent-merged:start -->
-- [psf/black#5725](https://github.com/psf/black/pull/5725) Fix crash on a doubly parenthesized walrus as a with item
-- [psf/black#5726](https://github.com/psf/black/pull/5726) Fix wrap_comprehension_in crash on a parenthesized walrus or bare yield iterable (preview)
-- [newton-physics/newton#5362](https://github.com/newton-physics/newton/pull/5362) Fix particle builder helpers for non-Warp vectors
-- [pixeltable/pixeltable#2092](https://github.com/pixeltable/pixeltable/pull/2092) Keep the element dtype of tensor columns in import_parquet()
-- [opencv/opencv#30896](https://github.com/opencv/opencv/pull/30896) dnn: fix depthwise 3x3 convolution with dilation and on small inputs
+- [NVIDIA-NeMo/Automodel#4736](https://github.com/NVIDIA-NeMo/Automodel/pull/4736) fix(shared): map complex64 dtype strings to torch.complex64
+- [aeon-toolkit/aeon#4036](https://github.com/aeon-toolkit/aeon/pull/4036) [BUG] Initialise ERP boundary with cumulative gap cost
+- [roboflow/rf-detr#1792](https://github.com/roboflow/rf-detr/pull/1792) fix(datasets): re-derive boxes from the cropped masks in the torchvision crop
+- [sonos/tract#3649](https://github.com/sonos/tract/pull/3649) core: leave OneHot rows off when the index is outside [-dim, dim)
+- [sonos/tract#3648](https://github.com/sonos/tract/pull/3648) core: parse an explicit empty output in an axes mapping as a scalar output
 <!-- recent-merged:end -->
 
 </details>
