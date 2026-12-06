@@ -3,7 +3,7 @@
 <h3 align="center">🏢 Open-source contributions at</h3>
 
 <!-- big-names:start -->
-<p align="center"><b>205+ merged pull requests in 70+ open-source projects</b></p>
+<p align="center"><b>210+ merged pull requests in 70+ open-source projects</b></p>
 <p align="center">
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3ANVIDIA+org%3ANVIDIA-NeMo+org%3ANVlabs+org%3Aisaac-sim+org%3ANVIDIA-Omniverse&type=pullrequests"><img src="https://img.shields.io/badge/NVIDIA-23%20merged-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="NVIDIA: 23 merged pull requests"></a>
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Agoogle+org%3Agoogle-deepmind+org%3Agoogle-research+org%3Agoogle-ai-edge+org%3Atensorflow+org%3Akeras-team+org%3Ajax-ml&type=pullrequests"><img src="https://img.shields.io/badge/Google-4%20merged-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google: 4 merged pull requests"></a>
@@ -71,7 +71,7 @@ Transfer-Encoding: chunked
       "Data Structures and Algorithms",
       "Exploring new technologies"
     ],
-    "open_source": "205+ merged fixes in 70+ upstream projects"
+    "open_source": "210+ merged fixes in 70+ upstream projects"
   }
 }
 ```
@@ -128,11 +128,11 @@ Also merged in Hugging Face PEFT and timm, NVIDIA Model Optimizer, NeMo Speech a
 <summary><b>Recently merged</b> (updated daily)</summary>
 
 <!-- recent-merged:start -->
+- [LostRuins/koboldcpp#2703](https://github.com/LostRuins/koboldcpp/pull/2703) Accept null or invalid repeat_penalty, top_k and max values instead of failing the request
+- [sonos/tract#3723](https://github.com/sonos/tract/pull/3723) onnx: compute LogSoftmax with the stable log-sum-exp kernel
+- [opengeos/geoai#1067](https://github.com/opengeos/geoai/pull/1067) fix(conversion): keep 3D layout in coords_to_xy when points fall outside the raster
 - [NVIDIA-NeMo/Automodel#4736](https://github.com/NVIDIA-NeMo/Automodel/pull/4736) fix(shared): map complex64 dtype strings to torch.complex64
 - [aeon-toolkit/aeon#4036](https://github.com/aeon-toolkit/aeon/pull/4036) [BUG] Initialise ERP boundary with cumulative gap cost
-- [roboflow/rf-detr#1792](https://github.com/roboflow/rf-detr/pull/1792) fix(datasets): re-derive boxes from the cropped masks in the torchvision crop
-- [sonos/tract#3649](https://github.com/sonos/tract/pull/3649) core: leave OneHot rows off when the index is outside [-dim, dim)
-- [sonos/tract#3648](https://github.com/sonos/tract/pull/3648) core: parse an explicit empty output in an axes mapping as a scalar output
 <!-- recent-merged:end -->
 
 </details>
