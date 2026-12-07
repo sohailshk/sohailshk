@@ -3,7 +3,7 @@
 <h3 align="center">🏢 Open-source contributions at</h3>
 
 <!-- big-names:start -->
-<p align="center"><b>210+ merged pull requests in 70+ open-source projects</b></p>
+<p align="center"><b>215+ merged pull requests in 75+ open-source projects</b></p>
 <p align="center">
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3ANVIDIA+org%3ANVIDIA-NeMo+org%3ANVlabs+org%3Aisaac-sim+org%3ANVIDIA-Omniverse&type=pullrequests"><img src="https://img.shields.io/badge/NVIDIA-23%20merged-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="NVIDIA: 23 merged pull requests"></a>
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Agoogle+org%3Agoogle-deepmind+org%3Agoogle-research+org%3Agoogle-ai-edge+org%3Atensorflow+org%3Akeras-team+org%3Ajax-ml&type=pullrequests"><img src="https://img.shields.io/badge/Google-4%20merged-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google: 4 merged pull requests"></a>
@@ -11,7 +11,7 @@
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3ARobotLocomotion+org%3AToyotaResearchInstitute+org%3ATRI-ML&type=pullrequests"><img src="https://img.shields.io/badge/Toyota%20Research%20Institute-5%20merged-EB0A1E?style=for-the-badge&logo=toyota&logoColor=white" alt="Toyota Research Institute: 5 merged pull requests"></a>
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Aintel+org%3Aopenvinotoolkit+org%3Aopen-edge-platform&type=pullrequests"><img src="https://img.shields.io/badge/Intel-2%20merged-0071C5?style=for-the-badge&logo=intel&logoColor=white" alt="Intel: 2 merged pull requests"></a>
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Aaws+org%3Aawslabs+org%3Aautogluon&type=pullrequests"><img src="https://img.shields.io/badge/Amazon-1%20merged-FF9900?style=for-the-badge" alt="Amazon: 1 merged pull request"></a>
-  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Aalibaba+org%3Amodelscope+org%3AQwenLM&type=pullrequests"><img src="https://img.shields.io/badge/Alibaba-4%20merged-FF6A00?style=for-the-badge&logo=alibabadotcom&logoColor=white" alt="Alibaba: 4 merged pull requests"></a>
+  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Aalibaba+org%3Amodelscope+org%3AQwenLM&type=pullrequests"><img src="https://img.shields.io/badge/Alibaba-5%20merged-FF6A00?style=for-the-badge&logo=alibabadotcom&logoColor=white" alt="Alibaba: 5 merged pull requests"></a>
 </p>
 <p align="center">
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Afeast-dev+org%3Adocling-project&type=pullrequests"><img src="https://img.shields.io/badge/Linux%20Foundation-15%20merged-003778?style=for-the-badge&logo=linuxfoundation&logoColor=white" alt="Linux Foundation: 15 merged pull requests"></a>
@@ -26,7 +26,7 @@
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Aroboflow&type=pullrequests"><img src="https://img.shields.io/badge/Roboflow-10%20merged-6706CE?style=flat-square&logo=roboflow&logoColor=white" alt="Roboflow: 10 merged pull requests"></a>
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3ALightning-AI&type=pullrequests"><img src="https://img.shields.io/badge/Lightning%20AI-1%20merged-792EE5?style=flat-square&logo=lightning&logoColor=white" alt="Lightning AI: 1 merged pull request"></a>
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Avllm-project&type=pullrequests"><img src="https://img.shields.io/badge/vLLM-1%20merged-30A2FF?style=flat-square" alt="vLLM: 1 merged pull request"></a>
-  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Aonnx&type=pullrequests"><img src="https://img.shields.io/badge/ONNX-1%20merged-005CED?style=flat-square&logo=onnx&logoColor=white" alt="ONNX: 1 merged pull request"></a>
+  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Aonnx&type=pullrequests"><img src="https://img.shields.io/badge/ONNX-2%20merged-005CED?style=flat-square&logo=onnx&logoColor=white" alt="ONNX: 2 merged pull requests"></a>
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Admlc&type=pullrequests"><img src="https://img.shields.io/badge/XGBoost-1%20merged-189FDD?style=flat-square" alt="XGBoost: 1 merged pull request"></a>
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Atesseract-ocr&type=pullrequests"><img src="https://img.shields.io/badge/Tesseract%20OCR-3%20merged-1E88E5?style=flat-square" alt="Tesseract OCR: 3 merged pull requests"></a>
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Alballabio&type=pullrequests"><img src="https://img.shields.io/badge/QuantLib-11%20merged-2E7D32?style=flat-square" alt="QuantLib: 11 merged pull requests"></a>
@@ -71,7 +71,7 @@ Transfer-Encoding: chunked
       "Data Structures and Algorithms",
       "Exploring new technologies"
     ],
-    "open_source": "210+ merged fixes in 70+ upstream projects"
+    "open_source": "215+ merged fixes in 75+ upstream projects"
   }
 }
 ```
@@ -117,7 +117,7 @@ Transfer-Encoding: chunked
 | [MCAP · Foxglove](https://github.com/foxglove/mcap/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:foxglove/mcap -->4<!-- /n --> | [Schemas and channels were not written when the last chunk had no messages](https://github.com/foxglove/mcap/pull/1963) |
 | [Trimesh](https://github.com/mikedh/trimesh/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:mikedh/trimesh -->4<!-- /n --> | [subdivide broke on meshes with 1D vertex attributes](https://github.com/mikedh/trimesh/pull/2686) |
 | [CVXPY](https://github.com/cvxpy/cvxpy/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:cvxpy/cvxpy -->4<!-- /n --> | [The dotsort gradient was wrong for matrix arguments](https://github.com/cvxpy/cvxpy/pull/3607) |
-| [FunASR · Alibaba](https://github.com/modelscope/FunASR/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:modelscope/FunASR -->4<!-- /n --> | [int16 NumPy waveforms reached the models without scaling to [-1, 1)](https://github.com/modelscope/FunASR/pull/3890) |
+| [FunASR · Alibaba](https://github.com/modelscope/FunASR/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:modelscope/FunASR -->5<!-- /n --> | [int16 NumPy waveforms reached the models without scaling to [-1, 1)](https://github.com/modelscope/FunASR/pull/3890) |
 
 </details>
 
@@ -128,11 +128,11 @@ Also merged in Hugging Face PEFT and timm, NVIDIA Model Optimizer, NeMo Speech a
 <summary><b>Recently merged</b> (updated daily)</summary>
 
 <!-- recent-merged:start -->
-- [LostRuins/koboldcpp#2703](https://github.com/LostRuins/koboldcpp/pull/2703) Accept null or invalid repeat_penalty, top_k and max values instead of failing the request
-- [sonos/tract#3723](https://github.com/sonos/tract/pull/3723) onnx: compute LogSoftmax with the stable log-sum-exp kernel
-- [opengeos/geoai#1067](https://github.com/opengeos/geoai/pull/1067) fix(conversion): keep 3D layout in coords_to_xy when points fall outside the raster
-- [NVIDIA-NeMo/Automodel#4736](https://github.com/NVIDIA-NeMo/Automodel/pull/4736) fix(shared): map complex64 dtype strings to torch.complex64
-- [aeon-toolkit/aeon#4036](https://github.com/aeon-toolkit/aeon/pull/4036) [BUG] Initialise ERP boundary with cumulative gap cost
+- [onnx/onnx#8768](https://github.com/onnx/onnx/pull/8768) fix(compose): import each opset domain once in merge_models
+- [modelscope/FunASR#3912](https://github.com/modelscope/FunASR/pull/3912) fix(audio): scale int32 numpy and int16/int32 tensor waveforms to [-1, 1)
+- [sunlabuiuc/PyHealth#1816](https://github.com/sunlabuiuc/PyHealth/pull/1816) fix(metrics): Correct alert_rate_metrics top-share flag count
+- [aeon-toolkit/aeon#4107](https://github.com/aeon-toolkit/aeon/pull/4107) [BUG] Build the pairwise ddtw and wddtw bounding matrix from the derivative length
+- [thu-ml/tianshou#1339](https://github.com/thu-ml/tianshou/pull/1339) Respect sample_avail in prioritized replay and handle float16 inputs
 <!-- recent-merged:end -->
 
 </details>
