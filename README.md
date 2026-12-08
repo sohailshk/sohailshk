@@ -3,11 +3,11 @@
 <h3 align="center">🏢 Open-source contributions at</h3>
 
 <!-- big-names:start -->
-<p align="center"><b>215+ merged pull requests in 75+ open-source projects</b></p>
+<p align="center"><b>220+ merged pull requests in 75+ open-source projects</b></p>
 <p align="center">
-  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3ANVIDIA+org%3ANVIDIA-NeMo+org%3ANVlabs+org%3Aisaac-sim+org%3ANVIDIA-Omniverse&type=pullrequests"><img src="https://img.shields.io/badge/NVIDIA-23%20merged-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="NVIDIA: 23 merged pull requests"></a>
+  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3ANVIDIA+org%3ANVIDIA-NeMo+org%3ANVlabs+org%3Aisaac-sim+org%3ANVIDIA-Omniverse&type=pullrequests"><img src="https://img.shields.io/badge/NVIDIA-24%20merged-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="NVIDIA: 24 merged pull requests"></a>
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Agoogle+org%3Agoogle-deepmind+org%3Agoogle-research+org%3Agoogle-ai-edge+org%3Atensorflow+org%3Akeras-team+org%3Ajax-ml&type=pullrequests"><img src="https://img.shields.io/badge/Google-4%20merged-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google: 4 merged pull requests"></a>
-  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Ahuggingface&type=pullrequests"><img src="https://img.shields.io/badge/Hugging%20Face-5%20merged-FFD21E?style=for-the-badge&logo=huggingface&logoColor=white" alt="Hugging Face: 5 merged pull requests"></a>
+  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Ahuggingface&type=pullrequests"><img src="https://img.shields.io/badge/Hugging%20Face-6%20merged-FFD21E?style=for-the-badge&logo=huggingface&logoColor=white" alt="Hugging Face: 6 merged pull requests"></a>
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3ARobotLocomotion+org%3AToyotaResearchInstitute+org%3ATRI-ML&type=pullrequests"><img src="https://img.shields.io/badge/Toyota%20Research%20Institute-5%20merged-EB0A1E?style=for-the-badge&logo=toyota&logoColor=white" alt="Toyota Research Institute: 5 merged pull requests"></a>
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Aintel+org%3Aopenvinotoolkit+org%3Aopen-edge-platform&type=pullrequests"><img src="https://img.shields.io/badge/Intel-2%20merged-0071C5?style=for-the-badge&logo=intel&logoColor=white" alt="Intel: 2 merged pull requests"></a>
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Aaws+org%3Aawslabs+org%3Aautogluon&type=pullrequests"><img src="https://img.shields.io/badge/Amazon-1%20merged-FF9900?style=for-the-badge" alt="Amazon: 1 merged pull request"></a>
@@ -33,7 +33,7 @@
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Alance-format&type=pullrequests"><img src="https://img.shields.io/badge/Lance-11%20merged-E2583E?style=flat-square" alt="Lance: 11 merged pull requests"></a>
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Afoxglove&type=pullrequests"><img src="https://img.shields.io/badge/Foxglove%20MCAP-4%20merged-6F3BE8?style=flat-square&logo=foxglove&logoColor=white" alt="Foxglove MCAP: 4 merged pull requests"></a>
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Acvxpy&type=pullrequests"><img src="https://img.shields.io/badge/CVXPY-4%20merged-8C1515?style=flat-square" alt="CVXPY: 4 merged pull requests"></a>
-  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Axorbitsai&type=pullrequests"><img src="https://img.shields.io/badge/Xorbits%20Inference-3%20merged-4E5BF6?style=flat-square" alt="Xorbits Inference: 3 merged pull requests"></a>
+  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Axorbitsai&type=pullrequests"><img src="https://img.shields.io/badge/Xorbits%20Inference-4%20merged-4E5BF6?style=flat-square" alt="Xorbits Inference: 4 merged pull requests"></a>
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Apyro-ppl&type=pullrequests"><img src="https://img.shields.io/badge/NumPyro-3%20merged-F05A2C?style=flat-square" alt="NumPyro: 3 merged pull requests"></a>
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Ainfluxdata&type=pullrequests"><img src="https://img.shields.io/badge/InfluxData-3%20merged-22ADF6?style=flat-square&logo=influxdb&logoColor=white" alt="InfluxData: 3 merged pull requests"></a>
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3ANixtla&type=pullrequests"><img src="https://img.shields.io/badge/Nixtla-3%20merged-0E1E3B?style=flat-square" alt="Nixtla: 3 merged pull requests"></a>
@@ -71,7 +71,7 @@ Transfer-Encoding: chunked
       "Data Structures and Algorithms",
       "Exploring new technologies"
     ],
-    "open_source": "215+ merged fixes in 75+ upstream projects"
+    "open_source": "220+ merged fixes in 75+ upstream projects"
   }
 }
 ```
@@ -91,7 +91,7 @@ Transfer-Encoding: chunked
 | [Transformers · Hugging Face](https://github.com/huggingface/transformers/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:huggingface/transformers -->1<!-- /n --> | [Falcon let packed sequences attend across each other](https://github.com/huggingface/transformers/pull/50894) |
 | [TensorRT-LLM · NVIDIA](https://github.com/NVIDIA/TensorRT-LLM/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:NVIDIA/TensorRT-LLM -->3<!-- /n --> | [load_image failed on file:// URIs and special characters](https://github.com/NVIDIA/TensorRT-LLM/pull/22193) |
 | [NeMo Automodel · NVIDIA](https://github.com/NVIDIA-NeMo/Automodel/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:NVIDIA-NeMo/Automodel -->9<!-- /n --> | [Ranks owning one of several nanogpt shards trained on only a slice of it](https://github.com/NVIDIA-NeMo/Automodel/pull/4825) |
-| [Earth-2 Studio · NVIDIA](https://github.com/NVIDIA/earth2studio/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:NVIDIA/earth2studio -->7<!-- /n --> | [ISD weather-station data returned duplicate rows and missed cross-year windows](https://github.com/NVIDIA/earth2studio/pull/1374) |
+| [Earth-2 Studio · NVIDIA](https://github.com/NVIDIA/earth2studio/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:NVIDIA/earth2studio -->8<!-- /n --> | [ISD weather-station data returned duplicate rows and missed cross-year windows](https://github.com/NVIDIA/earth2studio/pull/1374) |
 | [MuJoCo · Google DeepMind](https://github.com/google-deepmind/mujoco/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:google-deepmind/mujoco -->3<!-- /n --> | [MJX RK4 steps returned sensor data from the wrong stage](https://github.com/google-deepmind/mujoco/pull/3903) |
 | [Drake · Toyota Research Institute](https://github.com/RobotLocomotion/drake/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:RobotLocomotion/drake -->5<!-- /n --> | [yaml_load shared aliased nodes instead of copying them](https://github.com/RobotLocomotion/drake/pull/25230) |
 | [OpenCV](https://github.com/opencv/opencv/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:opencv/opencv -->14<!-- /n --> | [CLAHE read pixels outside a sub-matrix while padding](https://github.com/opencv/opencv/pull/30782) |
@@ -128,11 +128,11 @@ Also merged in Hugging Face PEFT and timm, NVIDIA Model Optimizer, NeMo Speech a
 <summary><b>Recently merged</b> (updated daily)</summary>
 
 <!-- recent-merged:start -->
-- [onnx/onnx#8768](https://github.com/onnx/onnx/pull/8768) fix(compose): import each opset domain once in merge_models
-- [modelscope/FunASR#3912](https://github.com/modelscope/FunASR/pull/3912) fix(audio): scale int32 numpy and int16/int32 tensor waveforms to [-1, 1)
-- [sunlabuiuc/PyHealth#1816](https://github.com/sunlabuiuc/PyHealth/pull/1816) fix(metrics): Correct alert_rate_metrics top-share flag count
-- [aeon-toolkit/aeon#4107](https://github.com/aeon-toolkit/aeon/pull/4107) [BUG] Build the pairwise ddtw and wddtw bounding matrix from the derivative length
-- [thu-ml/tianshou#1339](https://github.com/thu-ml/tianshou/pull/1339) Respect sample_avail in prioritized replay and handle float16 inputs
+- [huggingface/speech-to-speech#841](https://github.com/huggingface/speech-to-speech/pull/841) Keep combining marks and joiners in text sent to TTS
+- [borglab/gtsam#2966](https://github.com/borglab/gtsam/pull/2966) Wrap Cal3Bundler calibrate/uncalibrate and vector() for distorted calibrations
+- [xorbitsai/inference#6171](https://github.com/xorbitsai/inference/pull/6171) fix(llm): keep text around DeepSeek V3.1, V3.2 and V4 tool calls when streaming
+- [NVIDIA/earth2studio#1475](https://github.com/NVIDIA/earth2studio/pull/1475) Propagate NaN in the non-fair CRPS
+- [EvolvingLMMs-Lab/lmms-eval#1744](https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1744) fix(llava_interleave_bench,viewspatial): do not read the article "a" as option A
 <!-- recent-merged:end -->
 
 </details>
