@@ -3,7 +3,7 @@
 <h3 align="center">🏢 Open-source contributions at</h3>
 
 <!-- big-names:start -->
-<p align="center"><b>220+ merged pull requests in 75+ open-source projects</b></p>
+<p align="center"><b>225+ merged pull requests in 75+ open-source projects</b></p>
 <p align="center">
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3ANVIDIA+org%3ANVIDIA-NeMo+org%3ANVlabs+org%3Aisaac-sim+org%3ANVIDIA-Omniverse&type=pullrequests"><img src="https://img.shields.io/badge/NVIDIA-24%20merged-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="NVIDIA: 24 merged pull requests"></a>
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Agoogle+org%3Agoogle-deepmind+org%3Agoogle-research+org%3Agoogle-ai-edge+org%3Atensorflow+org%3Akeras-team+org%3Ajax-ml&type=pullrequests"><img src="https://img.shields.io/badge/Google-4%20merged-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google: 4 merged pull requests"></a>
@@ -71,7 +71,7 @@ Transfer-Encoding: chunked
       "Data Structures and Algorithms",
       "Exploring new technologies"
     ],
-    "open_source": "220+ merged fixes in 75+ upstream projects"
+    "open_source": "225+ merged fixes in 75+ upstream projects"
   }
 }
 ```
@@ -128,11 +128,11 @@ Also merged in Hugging Face PEFT and timm, NVIDIA Model Optimizer, NeMo Speech a
 <summary><b>Recently merged</b> (updated daily)</summary>
 
 <!-- recent-merged:start -->
+- [serengil/deepface#1762](https://github.com/serengil/deepface/pull/1762) Clip aligned facial areas that overflow the image on the left or top
+- [pixeltable/pixeltable#2080](https://github.com/pixeltable/pixeltable/pull/2080) Export Float columns as float64 instead of float32
+- [pixeltable/pixeltable#2097](https://github.com/pixeltable/pixeltable/pull/2097) Keep eval_detections scores in the order of tp and fp
+- [fastmachinelearning/hls4ml#1612](https://github.com/fastmachinelearning/hls4ml/pull/1612) Transpose PyTorch Linear weights when channels_last_conversion is off
 - [huggingface/speech-to-speech#841](https://github.com/huggingface/speech-to-speech/pull/841) Keep combining marks and joiners in text sent to TTS
-- [borglab/gtsam#2966](https://github.com/borglab/gtsam/pull/2966) Wrap Cal3Bundler calibrate/uncalibrate and vector() for distorted calibrations
-- [xorbitsai/inference#6171](https://github.com/xorbitsai/inference/pull/6171) fix(llm): keep text around DeepSeek V3.1, V3.2 and V4 tool calls when streaming
-- [NVIDIA/earth2studio#1475](https://github.com/NVIDIA/earth2studio/pull/1475) Propagate NaN in the non-fair CRPS
-- [EvolvingLMMs-Lab/lmms-eval#1744](https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1744) fix(llava_interleave_bench,viewspatial): do not read the article "a" as option A
 <!-- recent-merged:end -->
 
 </details>
