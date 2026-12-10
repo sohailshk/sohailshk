@@ -5,7 +5,7 @@
 <!-- big-names:start -->
 <p align="center"><b>225+ merged pull requests in 75+ open-source projects</b></p>
 <p align="center">
-  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3ANVIDIA+org%3ANVIDIA-NeMo+org%3ANVlabs+org%3Aisaac-sim+org%3ANVIDIA-Omniverse&type=pullrequests"><img src="https://img.shields.io/badge/NVIDIA-24%20merged-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="NVIDIA: 24 merged pull requests"></a>
+  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3ANVIDIA+org%3ANVIDIA-NeMo+org%3ANVlabs+org%3Aisaac-sim+org%3ANVIDIA-Omniverse&type=pullrequests"><img src="https://img.shields.io/badge/NVIDIA-25%20merged-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="NVIDIA: 25 merged pull requests"></a>
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Agoogle+org%3Agoogle-deepmind+org%3Agoogle-research+org%3Agoogle-ai-edge+org%3Atensorflow+org%3Akeras-team+org%3Ajax-ml&type=pullrequests"><img src="https://img.shields.io/badge/Google-4%20merged-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google: 4 merged pull requests"></a>
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Ahuggingface&type=pullrequests"><img src="https://img.shields.io/badge/Hugging%20Face-6%20merged-FFD21E?style=for-the-badge&logo=huggingface&logoColor=white" alt="Hugging Face: 6 merged pull requests"></a>
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3ARobotLocomotion+org%3AToyotaResearchInstitute+org%3ATRI-ML&type=pullrequests"><img src="https://img.shields.io/badge/Toyota%20Research%20Institute-5%20merged-EB0A1E?style=for-the-badge&logo=toyota&logoColor=white" alt="Toyota Research Institute: 5 merged pull requests"></a>
@@ -91,7 +91,7 @@ Transfer-Encoding: chunked
 | [Transformers · Hugging Face](https://github.com/huggingface/transformers/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:huggingface/transformers -->1<!-- /n --> | [Falcon let packed sequences attend across each other](https://github.com/huggingface/transformers/pull/50894) |
 | [TensorRT-LLM · NVIDIA](https://github.com/NVIDIA/TensorRT-LLM/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:NVIDIA/TensorRT-LLM -->3<!-- /n --> | [load_image failed on file:// URIs and special characters](https://github.com/NVIDIA/TensorRT-LLM/pull/22193) |
 | [NeMo Automodel · NVIDIA](https://github.com/NVIDIA-NeMo/Automodel/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:NVIDIA-NeMo/Automodel -->9<!-- /n --> | [Ranks owning one of several nanogpt shards trained on only a slice of it](https://github.com/NVIDIA-NeMo/Automodel/pull/4825) |
-| [Earth-2 Studio · NVIDIA](https://github.com/NVIDIA/earth2studio/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:NVIDIA/earth2studio -->8<!-- /n --> | [ISD weather-station data returned duplicate rows and missed cross-year windows](https://github.com/NVIDIA/earth2studio/pull/1374) |
+| [Earth-2 Studio · NVIDIA](https://github.com/NVIDIA/earth2studio/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:NVIDIA/earth2studio -->9<!-- /n --> | [ISD weather-station data returned duplicate rows and missed cross-year windows](https://github.com/NVIDIA/earth2studio/pull/1374) |
 | [MuJoCo · Google DeepMind](https://github.com/google-deepmind/mujoco/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:google-deepmind/mujoco -->3<!-- /n --> | [MJX RK4 steps returned sensor data from the wrong stage](https://github.com/google-deepmind/mujoco/pull/3903) |
 | [Drake · Toyota Research Institute](https://github.com/RobotLocomotion/drake/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:RobotLocomotion/drake -->5<!-- /n --> | [yaml_load shared aliased nodes instead of copying them](https://github.com/RobotLocomotion/drake/pull/25230) |
 | [OpenCV](https://github.com/opencv/opencv/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:opencv/opencv -->14<!-- /n --> | [CLAHE read pixels outside a sub-matrix while padding](https://github.com/opencv/opencv/pull/30782) |
@@ -128,11 +128,11 @@ Also merged in Hugging Face PEFT and timm, NVIDIA Model Optimizer, NeMo Speech a
 <summary><b>Recently merged</b> (updated daily)</summary>
 
 <!-- recent-merged:start -->
+- [borglab/gtsam#2925](https://github.com/borglab/gtsam/pull/2925) Restore csquared_ when deserializing Tukey and AsymmetricTukey losses
+- [pixeltable/pixeltable#2108](https://github.com/pixeltable/pixeltable/pull/2108) Return 0.0 from exp() in SQL when the result underflows
+- [NVIDIA/earth2studio#1412](https://github.com/NVIDIA/earth2studio/pull/1412) Return CMIP6 tcc and sic as fractions instead of percent
 - [serengil/deepface#1762](https://github.com/serengil/deepface/pull/1762) Clip aligned facial areas that overflow the image on the left or top
 - [pixeltable/pixeltable#2080](https://github.com/pixeltable/pixeltable/pull/2080) Export Float columns as float64 instead of float32
-- [pixeltable/pixeltable#2097](https://github.com/pixeltable/pixeltable/pull/2097) Keep eval_detections scores in the order of tp and fp
-- [fastmachinelearning/hls4ml#1612](https://github.com/fastmachinelearning/hls4ml/pull/1612) Transpose PyTorch Linear weights when channels_last_conversion is off
-- [huggingface/speech-to-speech#841](https://github.com/huggingface/speech-to-speech/pull/841) Keep combining marks and joiners in text sent to TTS
 <!-- recent-merged:end -->
 
 </details>
