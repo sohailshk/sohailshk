@@ -3,7 +3,7 @@
 <h3 align="center">🏢 Open-source contributions at</h3>
 
 <!-- big-names:start -->
-<p align="center"><b>225+ merged pull requests in 75+ open-source projects</b></p>
+<p align="center"><b>230+ merged pull requests in 75+ open-source projects</b></p>
 <p align="center">
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3ANVIDIA+org%3ANVIDIA-NeMo+org%3ANVlabs+org%3Aisaac-sim+org%3ANVIDIA-Omniverse&type=pullrequests"><img src="https://img.shields.io/badge/NVIDIA-25%20merged-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="NVIDIA: 25 merged pull requests"></a>
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Agoogle+org%3Agoogle-deepmind+org%3Agoogle-research+org%3Agoogle-ai-edge+org%3Atensorflow+org%3Akeras-team+org%3Ajax-ml&type=pullrequests"><img src="https://img.shields.io/badge/Google-4%20merged-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google: 4 merged pull requests"></a>
@@ -15,8 +15,8 @@
 </p>
 <p align="center">
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Afeast-dev+org%3Adocling-project&type=pullrequests"><img src="https://img.shields.io/badge/Linux%20Foundation-15%20merged-003778?style=for-the-badge&logo=linuxfoundation&logoColor=white" alt="Linux Foundation: 15 merged pull requests"></a>
-  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Aapache&type=pullrequests"><img src="https://img.shields.io/badge/Apache%20Software%20Foundation-15%20merged-D22128?style=for-the-badge&logo=apache&logoColor=white" alt="Apache Software Foundation: 15 merged pull requests"></a>
-  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Anewton-physics&type=pullrequests"><img src="https://img.shields.io/badge/Newton%20%C2%B7%20Google%20DeepMind%2C%20NVIDIA%2C%20Disney%20Research-7%20merged-5E35B1?style=for-the-badge" alt="Newton · Google DeepMind, NVIDIA, Disney Research: 7 merged pull requests"></a>
+  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Aapache&type=pullrequests"><img src="https://img.shields.io/badge/Apache%20Software%20Foundation-16%20merged-D22128?style=for-the-badge&logo=apache&logoColor=white" alt="Apache Software Foundation: 16 merged pull requests"></a>
+  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Anewton-physics&type=pullrequests"><img src="https://img.shields.io/badge/Newton%20%C2%B7%20Google%20DeepMind%2C%20NVIDIA%2C%20Disney%20Research-8%20merged-5E35B1?style=for-the-badge" alt="Newton · Google DeepMind, NVIDIA, Disney Research: 8 merged pull requests"></a>
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Apsf&type=pullrequests"><img src="https://img.shields.io/badge/Python%20Software%20Foundation-3%20merged-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python Software Foundation: 3 merged pull requests"></a>
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asohailshk+org%3Anats-io&type=pullrequests"><img src="https://img.shields.io/badge/NATS%20%C2%B7%20CNCF-1%20merged-27AAE1?style=for-the-badge&logo=natsdotio&logoColor=white" alt="NATS · CNCF: 1 merged pull request"></a>
 </p>
@@ -71,7 +71,7 @@ Transfer-Encoding: chunked
       "Data Structures and Algorithms",
       "Exploring new technologies"
     ],
-    "open_source": "225+ merged fixes in 75+ upstream projects"
+    "open_source": "230+ merged fixes in 75+ upstream projects"
   }
 }
 ```
@@ -98,8 +98,8 @@ Transfer-Encoding: chunked
 | [Ultralytics](https://github.com/ultralytics/ultralytics/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:ultralytics/ultralytics -->5<!-- /n --> | [ONNX models on MPS crashed or drifted from CPU results](https://github.com/ultralytics/ultralytics/pull/27117) |
 | [Supervision · Roboflow](https://github.com/roboflow/supervision/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:roboflow/supervision -->7<!-- /n --> | [YOLO-NAS pose scores were lost as detection confidence](https://github.com/roboflow/supervision/pull/2909) |
 | [Feast · Linux Foundation](https://github.com/feast-dev/feast/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:feast-dev/feast -->12<!-- /n --> | [Point-in-time SQL joins mixed up entity rows](https://github.com/feast-dev/feast/pull/7124) |
-| [Apache Beam](https://github.com/apache/beam/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:apache/beam -->8<!-- /n --> | [RunInference ignored the device for custom inference functions](https://github.com/apache/beam/pull/41086) |
-| [Newton Physics](https://github.com/newton-physics/newton/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:newton-physics/newton -->7<!-- /n --> | [Joint frame updates never reached the native MuJoCo model](https://github.com/newton-physics/newton/pull/5373) |
+| [Apache Beam](https://github.com/apache/beam/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:apache/beam -->9<!-- /n --> | [RunInference ignored the device for custom inference functions](https://github.com/apache/beam/pull/41086) |
+| [Newton Physics](https://github.com/newton-physics/newton/pulls?q=is%3Apr+is%3Amerged+author%3Asohailshk) | <!-- n:newton-physics/newton -->8<!-- /n --> | [Joint frame updates never reached the native MuJoCo model](https://github.com/newton-physics/newton/pull/5373) |
 
 <details>
 <summary><b>More projects</b></summary>
@@ -128,11 +128,11 @@ Also merged in Hugging Face PEFT and timm, NVIDIA Model Optimizer, NeMo Speech a
 <summary><b>Recently merged</b> (updated daily)</summary>
 
 <!-- recent-merged:start -->
+- [apache/beam#41196](https://github.com/apache/beam/pull/41196) [RunInference] Do not mutate inference_args in the Anthropic request functions
+- [newton-physics/newton#5222](https://github.com/newton-physics/newton/pull/5222) Update ball-joint actuator force ranges from effort limits
 - [borglab/gtsam#2925](https://github.com/borglab/gtsam/pull/2925) Restore csquared_ when deserializing Tukey and AsymmetricTukey losses
 - [pixeltable/pixeltable#2108](https://github.com/pixeltable/pixeltable/pull/2108) Return 0.0 from exp() in SQL when the result underflows
 - [NVIDIA/earth2studio#1412](https://github.com/NVIDIA/earth2studio/pull/1412) Return CMIP6 tcc and sic as fractions instead of percent
-- [serengil/deepface#1762](https://github.com/serengil/deepface/pull/1762) Clip aligned facial areas that overflow the image on the left or top
-- [pixeltable/pixeltable#2080](https://github.com/pixeltable/pixeltable/pull/2080) Export Float columns as float64 instead of float32
 <!-- recent-merged:end -->
 
 </details>
